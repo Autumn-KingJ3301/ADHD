@@ -76,4 +76,4 @@ pyinstaller --windowed --name "May" --add-data "ui:ui" --collect-all whisper --c
 ---
 
 *May you find the focus you seek and the peace you deserve.*
-I couldn't write it myself so asked AI to write it. If you don't have anyone that you can talk to or feel better about what you're feeling, don't worry you are not alone.
+I couldn't write it myself so asked AI to write it. If you don't have anyone that you can talk to or feel better about what you're feeling, don't worry you are not alone.d
